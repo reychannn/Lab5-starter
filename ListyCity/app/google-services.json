@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365185597552",
+    "project_id": "listycityproject-reyyan",
+    "storage_bucket": "listycityproject-reyyan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365185597552:android:3d88a7eece17acd42274b5",
+        "android_client_info": {
+          "package_name": "com.example.lab5_starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYf3JaHzgFiqLOsMygxhcqzM0TJvcAmuY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
